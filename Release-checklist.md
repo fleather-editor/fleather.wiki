@@ -14,7 +14,7 @@
   ...
   parchment: ^x.y.z
   ```
-- Update `READ%E.md`
+- Update `README.md`
   ```markdown
   ## Get started
   Add Fleather to your dependencies.
