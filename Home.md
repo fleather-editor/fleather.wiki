@@ -1,1 +1,1 @@
-Welcome to the fleather wiki!
+Welcome to the Fleather wiki!
