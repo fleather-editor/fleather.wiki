@@ -29,9 +29,3 @@
 
 - Run `dart pub publish --dry-run` to check everything is ok
 - If everything is fine, run `dart pub publish`
-- Once published, revert Parchment dependency in Fleather's `pubspec.yaml` to local
-  ```yaml
-  dependencies:
-    parchment: 
-      path: ../parchment
-  ```
