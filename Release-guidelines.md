@@ -27,5 +27,7 @@
   ```
 ### Publishing
 
+- Update MIGRATION.md for any possible breaking change's migration guide
+- Run `dart pub global run pana .` to check scores
 - Run `dart pub publish --dry-run` to check everything is ok
 - If everything is fine, run `dart pub publish`
