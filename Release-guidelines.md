@@ -25,6 +25,7 @@
       sdk: flutter
     fleather: ^x.y.z
   ```
+- Create a release on the repo
 ### Publishing
 
 - Update MIGRATION.md for any possible breaking change's migration guide
